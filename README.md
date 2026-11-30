@@ -21,8 +21,8 @@ KiruPanel is built by [KiruDev Technologies](https://kirudevtechnologies.com) as
 
 ## Tech stack
 
-- Laravel (PHP) for the panel
-- Linux (Ubuntu / AlmaLinux) servers
+- Python with FastAPI for the panel API
+- Ubuntu 24.04 servers
 - Nginx / Apache, MariaDB, Postfix / Dovecot
 
 ## Roadmap
